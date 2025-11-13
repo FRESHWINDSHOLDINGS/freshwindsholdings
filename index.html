@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Premium SA Products | Freshwinds Holdings - Africa's Trusted Trade Partner</title>
+    <meta name="description" content="Order quality South African coffee, wine, cosmetics & more. Wholesale prices. Fast delivery to Rwanda, Uganda, DRC, Burundi & Africa. Get free quote in 24hrs.">
+    <meta name="keywords" content="South Africa exports, African trade, coffee suppliers, wine exporters, Rwanda imports, Uganda trade, DRC suppliers, Burundi business, Freshwinds Holdings">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f4c2c 0%, #1a7a47 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        /* Logo Section */
+        .logo-section {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .logo-box {
+            display: inline-block;
+            background: white;
+            padding: 30px 60px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        
+        .logo-text {
+            color: #1a7a47;
+            font-size: 2.5em;
+            font-weight: 900;
+            line-height: 1.2;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .logo-subtitle {
+            color: #0f4c2c;
+            font-size: 0.4em;
+            font-weight: 600;
+            letter-spacing: 3px;
+            margin-top: 5px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+            margin-bottom: 40px;
+        }
+        
+        .hero h1 {
+            font-size: 2.8em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            line-height: 1.3;
+        }
+        
+        .highlight {
+            color: #FFD700;
+            font-weight: 900;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.3em;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+        
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        
+        .badge {
+            background: rgba(255,255,255,0.25);
+            backdrop-filter: blur(10px);
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 0.95em;
+        }
+        
+        /* Main Content */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        /* Order Form */
+        .order-form {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        .form-header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+        
+        .urgency-tag {
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+            color: #0f4c2c;
+            padding: 10px 25px;
+            border-radius: 25px;
+            display: inline-block;
+            font-weight: 800;
+            font-size: 0.95em;
+            margin-bottom: 20px;
+            animation: pulse 2s infinite;
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .form-header h2 {
+            color: #0f4c2c;
+            font-size: 2.2em;
+            margin-bottom: 12px;
+        }
+        
+        .form-header p {
+            color: #666;
+            font-size: 1.1em;
+        }
+        
+        .form-group {
+            margin-bottom: 22px;
+        }
+        
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 8px;
+            font-size: 0.95em;
+        }
+        
+        .required {
+            color: #e74c3c;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1em;
+            font-family: inherit;
+            transition: all 0.3s;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #1a7a47;
+            box-shadow: 0 0 0 3px rgba(26, 122, 71, 0.1);
+        }
+        
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        
+        .products-checkboxes {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-top: 12px;
+        }
+        
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .checkbox-item:hover {
+            background: #e9ecef;
+        }
+        
+        .checkbox-item input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+        
+        .checkbox-item label {
+            margin: 0;
+            cursor: pointer;
+            font-weight: 500;
+            flex: 1;
+        }
+        
+        .submit-btn {
+            width: 100%;
+            padding: 20px;
+            background: linear-gradient(135deg, #1a7a47 0%, #0f4c2c 100%);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.3em;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-top: 15px;
+            box-shadow: 0 4px 15px rgba(26, 122, 71, 0.3);
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(26, 122, 71, 0.5);
+        }
+        
+        .submit-btn:active {
+            transform: translateY(0);
+        }
+        
+        .form-footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        .success-message {
+            display: none;
+            background: linear-gradient(135deg, #d4edda, #c3e6cb);
+            border: 3px solid #28a745;
+            color: #155724;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 20px rgba(40, 167, 69, 0.3);
+        }
+        
+        .success-message.show {
+            display: block;
+            animation: slideIn 0.5s ease-out;
+        }
+        
+        .success-message h3 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Benefits Sidebar */
+        .benefits-sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        .benefit-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .benefit-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .benefit-card h3 {
+            color: #0f4c2c;
+            font-size: 1.4em;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+        
+        .benefit-card p {
+            color: #666;
+            line-height: 1.7;
+            text-align: center;
+        }
+        
+        .products-showcase {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .products-showcase h3 {
+            color: #0f4c2c;
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .product-items {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+        
+        .product-item {
+            text-align: center;
+            padding: 20px 15px;
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border-radius: 12px;
+            transition: transform 0.3s;
+        }
+        
+        .product-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .product-item-icon {
+            font-size: 2.5em;
+            margin-bottom: 8px;
+        }
+        
+        .product-item-name {
+            font-weight: 600;
+            color: #333;
+            font-size: 0.9em;
+        }
+        
+        /* Countries Section */
+        .countries-section {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        
+        .countries-section h3 {
+            color: #0f4c2c;
+            font-size: 1.8em;
+            margin-bottom: 25px;
+        }
+        
+        .countries-grid {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 2.5em;
+        }
+        
+        /* Footer */
+        .footer {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+        }
+        
+        .footer h4 {
+            font-size: 1.3em;
+            margin-bottom: 15px;
+        }
+        
+        .contact-details {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+            font-size: 1.1em;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        /* WhatsApp Float Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: white;
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2em;
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.6);
+            cursor: pointer;
+            transition: transform 0.3s;
+            z-index: 1000;
+            text-decoration: none;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1) translateY(-5px);
+        }
+        
+        /* Mobile Responsive */
+        @media (max-width: 968px) {
+            .logo-text {
+                font-size: 1.8em;
+            }
+            
+            .logo-box {
+                padding: 20px 40px;
+            }
+            
+            .hero h1 {
+                font-size: 2em;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.1em;
+            }
+            
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-row,
+            .products-checkboxes {
+                grid-template-columns: 1fr;
+            }
+            
+            .product-items {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .trust-badges {
+                gap: 10px;
+            }
+            
+            .badge {
+                padding: 10px 18px;
+                font-size: 0.85em;
+            }
+            
+            .order-form {
+                padding: 30px 20px;
+            }
+            
+            .benefit-card,
+            .products-showcase {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Logo -->
+        <div class="logo-section">
+            <div class="logo-box">
+                <div class="logo-text">
+                    🌍 FRESHWINDS
+                    <div class="logo-subtitle">HOLDINGS</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Hero -->
+        <div class="hero">
+            <h1>Get <span class="highlight">Premium South African Products</span> Delivered to Your Business</h1>
+            <p class="hero-subtitle">Coffee • Wine • Cosmetics • Food • Household Goods & More</p>
+            
+            <div class="trust-badges">
+                <div class="badge">✅ Direct from SA Suppliers</div>
+                <div class="badge">💰 Wholesale Prices</div>
+                <div class="badge">🚚 Fast Delivery</div>
+                <div class="badge">🤝 Trusted by 100+ Businesses</div>
+            </div>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="content-grid">
+            <!-- Order Form -->
+            <div class="order-form">
+                <div class="form-header">
+                    <div class="urgency-tag">🔥 FREE SHIPPING ON FIRST ORDER</div>
+                    <h2>Request Your Free Quote</h2>
+                    <p>Fill the form below and get a custom quote within 24 hours via WhatsApp</p>
+                </div>
+                
+                <div class="success-message" id="successMessage">
+                    <h3>✅ Success!</h3>
+                    <p style="font-size: 1.1em; margin-top: 10px;">Your inquiry has been received!<br>Redirecting you to WhatsApp now...</p>
+                </div>
+                
+                <form id="orderForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Your Full Name <span class="required">*</span></label>
+                            <input type="text" id="fullName" required placeholder="e.g. John Mukasa">
+                        </div>
+                        <div class="form-group">
+                            <label>Company Name <span class="required">*</span></label>
+                            <input type="text" id="companyName" required placeholder="e.g. ABC Distributors">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>WhatsApp Number <span class="required">*</span></label>
+                            <input type="tel" id="whatsapp" required placeholder="+250 XXX XXX XXX">
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address <span class="required">*</span></label>
+                            <input type="email" id="email" required placeholder="your.email@company.com">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Your Country <span class="required">*</span></label>
+                            <select id="country" required>
+                                <option value="">Select your country</option>
+                                <option value="Rwanda">🇷🇼 Rwanda</option>
+                                <option value="Burundi">🇧🇮 Burundi</option>
+                                <option value="DR Congo">🇨🇩 DR Congo</option>
+                                <option value="Uganda">🇺🇬 Uganda</option>
+                                <option value="Kenya">🇰🇪 Kenya</option>
+                                <option value="Tanzania">🇹🇿 Tanzania</option>
+                                <option value="Zambia">🇿🇲 Zambia</option>
+                                <option value="Zimbabwe">🇿🇼 Zimbabwe</option>
+                                <option value="Mozambique">🇲🇿 Mozambique</option>
+                                <option value="Other African Country">Other African Country</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>City</label>
+                            <input type="text" id="city" placeholder="e.g. Kigali">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Products You're Interested In <span class="required">*</span> <span style="color: #666; font-weight: 400; font-size: 0.9em;">(Select at least one)</span></label>
+                        <div class="products-checkboxes">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="coffee" name="products" value="Coffee">
+                                <label for="coffee">☕ Coffee & Beverages</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="wine" name="products" value="Wine">
+                                <label for="wine">🍷 Wine & Spirits</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="cosmetics" name="products" value="Cosmetics">
+                                <label for="cosmetics">💄 Cosmetics & Beauty</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="food" name="products" value="Food">
+                                <label for="food">🍽️ Food Products</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="household" name="products" value="Household">
+                                <label for="household">🏠 Household Goods</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="other" name="products" value="Other">
+                                <label for="other">📦 Other Products</label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Expected Order Size</label>
+                        <select id="orderSize">
+                            <option value="">Select order volume</option>
+                            <option value="Sample Order">Sample Order (Trial/Testing)</option>
+                            <option value="Small (1-10 units)">Small Order (1-10 units)</option>
+                            <option value="Medium (11-50 units)">Medium Order (11-50 units)</option>
+                            <option value="Large (51-100 units)">Large Order (51-100 units)</option>
+                            <option value="Bulk (100+ units)">Bulk Order (100+ units)</option>
+                            <option value="Container Load">Full Container Load</option>
+                            <option value="Regular Monthly">Regular Monthly Orders</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Tell Us More About Your Needs</label>
+                        <textarea id="message" placeholder="Please share details about:
+• Specific products you're looking for
+• Quantities needed
+• Delivery timeline
+• Any special requirements
+• Budget range (optional)"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        🚀 GET MY FREE QUOTE NOW
+                    </button>
+                    
+                    <div class="form-footer">
+                        <p>🔒 Your information is secure. We respond within 24 hours guaranteed.</p>
+                    </div>
+                </form>
+            </div>
+            
+            <!-- Benefits Sidebar -->
+            <div class="benefits-sidebar">
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Fast Response</h3>
+                    <p>Get your custom quote within 24 hours. Our team responds via WhatsApp for instant communication.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">💎</div>
+                    <h3>Quality Guaranteed</h3>
+                    <p>100% authentic South African products. Every item verified and inspected before shipping.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌍</div>
+                    <h3>Complete Logistics</h3>
+                    <p>We handle everything from shipping to customs clearance. Delivered safely to your door.</p>
+                </div>
+                
+                <div class="products-showcase">
+                    <h3>Popular Products</h3>
+                    <div class="product-items">
+                        <div class="product-item">
+                            <div class="product-item-icon">☕</div>
+                            <div class="product-item-name">Coffee</div>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-item-icon">🍷</div>
+                            <div class="product-item-name">Wine</div>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-item-icon">💄</div>
+                            <div class="product-item-name">Cosmetics</div>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-item-icon">🍽️</div>
+                            <div class="product-item-name">Food</div>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-item-icon">🏠</div>
+                            <div class="product-item-name">Household</div>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-item-icon">📱</div>
+                            <div class="product-item-name">Electronics</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Countries Section -->
+        <div class="countries-section">
+            <h3>🌍 Proudly Serving Businesses Across Africa</h3>
+            <div class="countries-grid">
+                🇷🇼 🇧🇮 🇨🇩 🇺🇬 🇰🇪 🇹🇿 🇿🇲 🇿🇼 🇲🇿
+            </div>
+            <p style="margin-top: 25px; color: #666; font-size: 1.1em;">
+                <strong>Join 100+ satisfied businesses</strong> who trust Freshwinds Holdings for their South African product needs
+            </p>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <h4>📱 Contact Freshwinds Holdings</h4>
+            <div class="contact-details">
+                <div class="contact-item">
+                    <span>WhatsApp:</span>
+                    <strong>+27 65 678 7037</strong>
+                </div>
+                <div class="contact-item">
+                    <span>📍</span>
+                    <strong>Cape Town, South Africa</strong>
+                </div>
+                <div class="contact-item">
+                    <span>⏰</span>
+                    <strong>Available 24/7</strong>
+                </div>
+            </div>
+            <p style="margin-top: 25px; opacity: 0.8; font-size: 0.95em;">
+                © 2024 Freshwinds Holdings. Connecting Africa through quality trade.
+            </p>
+        </div>
+    </div>
+    
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/27656787037?text=Hello%20Freshwinds%20Holdings!%20I%27m%20interested%20in%20ordering%20South%20African%20products." 
+       class="whatsapp-float" 
+       target="_blank" 
+       title="Chat on WhatsApp">
+        💬
+    </a>
+
+    <script>
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const fullName = document.getElementById('fullName').value.trim();
+            const companyName = document.getElementById('companyName').value.trim();
+            const whatsapp = document.getElementById('whatsapp').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const country = document.getElementById('country').value;
+            const city = document.getElementById('city').value.trim();
+            const orderSize = document.getElementById('orderSize').value;
+            const message = document.getElementById('message').value.trim();
+            
+            // Get selected products
+            const selectedProducts = [];
+            document.querySelectorAll('input[name="products"]:checked').forEach(checkbox => {
+                selectedProducts.push(checkbox.value);
+            });
+            
+            // Validate products selection
+            if (selectedProducts.length === 0) {
+                alert('⚠️ Please select at least one product you\'re interested in.');
+                return;
+            }
+            
+            // Create WhatsApp message
+            const whatsappMessage = `
+🌟 *NEW ORDER INQUIRY - FRESHWINDS HOLDINGS*
+
+━━━━━━━━━━━━━━━━━━━━━━
+👤 *CLIENT INFORMATION*
+━━━━━━━━━━━━━━━━━━━━━━
+Name: ${fullName}
+Company: ${companyName}
+WhatsApp: ${whatsapp}
+Email: ${email}
+Location: ${city ? city + ', ' : ''}${country}
+
+━━━━━━━━━━━━━━━━━━━━━━
+📦 *ORDER DETAILS*
+━━━━━━━━━━━━━━━━━━━━━━
+Products Interested In:
+${selectedProducts.map(p => '✓ ' + p).join('\n')}
+
+Expected Order Size:
+${orderSize || 'Not specified'}
+
+━━━━━━━━━━━━━━━━━━━━━━
+💬 *ADDITIONAL DETAILS*
+━━━━━━━━━━━━━━━━━━━━━━
+${message || 'No additional details provided'}
+
+━━━━━━━━━━━━━━━━━━━━━━
+⚡ *ACTION REQUIRED*
+━━━━━━━━━━━━━━━━━━━━━━
+Please respond within 24 hours with:
+• Product availability
+• Pricing quote
+• Delivery timeline
+• Payment terms
+
+🌍 *Freshwinds Holdings*
+_Premium SA Products to Africa_
+            `.trim();
+            
+            // Show success message
+            document.getElementById('successMessage').classList.add('show');
+            
+            // Scroll to success message
+            document.getElementById('successMessage').scrollIntoView({ 
+                behavior: 'smooth', 
+                block: 'center' 
+            });
+            
+            // Reset form
+            document.getElementById('orderForm').reset();
+            
+            // Redirect to WhatsApp after 2 seconds
+            const whatsappNumber = '27656787037';
+            const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+            
+            setTimeout(() => {
+                window.open(whatsappURL, '_blank');
+            }, 2000);
+        });
+    </script>
+</body>
+</html>
